@@ -21,6 +21,7 @@ My primary focus was on **Requirements Analysis, Behavioral Modeling, Risk/Edge-
 - **Requirements & SRS Documentation:** Authored the System Requirements Specification (SRS) and structured functional/non-functional boundaries to align business needs with system workflows.
 - **Use Case Modeling (`UC01–UC06`):** Designed the Use Case Diagram and wrote detailed **Use Case Descriptions** covering *Place Counter Order, Place Order, Select Payment Method, Manage Membership, Pay with Cash,* and *Pay via PromptPay* (including main, alternative, and exception flows).
 - **Functional Test Case Design (`9 Test Cases`):** Designed and executed positive, negative, and boundary test cases across 3 core modules:
+  you can see in (https://docs.google.com/spreadsheets/d/1W7qGbvHbDKoSN23q665ZBcDtlWQ7NolqUIQ4MpVDH_o/edit?usp=sharing)
   - **Membership (`TC_PNT_001–003`):** Valid, invalid, and empty phone-number validation and point balance updates.
   - **Order & Cart (`TC_ORD_001–003`):** Adding items with modifiers, removing items with price recalculation, and queue generation.
   - **Payment (`TC_PAY_001–003`):** Exact cash payment, cash with change calculation, and PromptPay QR verification.
